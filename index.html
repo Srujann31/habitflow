@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabitFlow</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-blur blur-1"></div>
+  <div class="background-blur blur-2"></div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-left">
+        <p class="tag">Premium Productivity App</p>
+        <h1>HabitFlow</h1>
+        <p class="subtitle">
+          Build strong routines, track your daily wins, and stay consistent with a beautiful habit tracker.
+        </p>
+      </div>
+      <div class="hero-right card">
+        <p class="small-label">Today's Progress</p>
+        <h2 id="progressCount">0 / 0</h2>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+        <p id="progressText" class="muted">0% completed today</p>
+      </div>
+    </header>
+
+    <section class="dashboard">
+      <div class="card stats-card">
+        <p class="small-label">Current Date</p>
+        <h3 id="currentDate"></h3>
+      </div>
+
+      <div class="card stats-card">
+        <p class="small-label">Motivation</p>
+        <h3 id="quoteText">Small steps every day build big results.</h3>
+      </div>
+
+      <div class="card stats-card">
+        <p class="small-label">Longest Streak</p>
+        <h3><span id="bestStreak">0</span> days</h3>
+      </div>
+    </section>
+
+    <section class="add-habit card">
+      <div class="add-box">
+        <input type="text" id="habitInput" placeholder="Add a new habit... e.g. Study 1 hour" />
+        <button id="addHabitBtn">Add Habit</button>
+      </div>
+    </section>
+
+   <section class="main-grid" style="grid-template-columns: 1fr;">
+  <div class="card habits-section">
+        <div class="section-header">
+          <h2>Your Habits</h2>
+          <span id="habitCountBadge" class="badge">0 Habits</span>
+        </div>
+        <div id="habitList" class="habit-list">
+          <div class="empty-state">
+            <h3>No habits yet</h3>
+            <p>Add your first habit to start building your streak.</p>
+          </div>
+        </div>
+      </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
